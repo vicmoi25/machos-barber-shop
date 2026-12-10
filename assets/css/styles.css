@@ -152,7 +152,7 @@ html[lang^="es"] .lang [data-lang="es"], html[lang^="en"] .lang [data-lang="en"]
   animation: kenburns 22s ease-in-out infinite alternate;
 }
 .hero__media video { animation: none; }
-@keyframes kenburns { from { transform: scale(1.04); } to { transform: scale(1.16) translate(-2%, -1%); } }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.06) translate(-1%, -.5%); } }
 .hero__shade {
   position: absolute; inset: 0; z-index: -1;
   background:
