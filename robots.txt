@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vicmoi25.github.io/machos-barber-shop/sitemap.xml
