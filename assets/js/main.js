@@ -30,7 +30,7 @@
     'nav.services': 'Services', 'nav.about': 'About', 'nav.gallery': 'Lookbook', 'nav.reviews': 'Reviews', 'nav.location': 'Location', 'nav.open': 'Open menu',
     'cta.book': 'Book now', 'cta.bookNow': 'Book now', 'cta.whatsapp': 'Message us on WhatsApp',
     'hero.alt': "Barber doing a fade with clippers at Macho's Barber Shop",
-    'hero.title': 'Your style in the heart of <em>Miraflores</em>',
+    'hero.title': 'Barber shop in the heart of <em>Miraflores</em>',
     'hero.lead': 'Haircuts, fades and hot-towel beard rituals, just a short walk from Kennedy Park. Every service includes a complimentary drink.',
     'hero.address': 'Calle Berlín 413, Miraflores', 'hero.rating': '· 43 Google reviews', 'hero.hours': 'Mon–Sat · 10:00 am – 8:30 pm', 'hero.scroll': 'See services', 'services.title': 'Services & prices',
     'services.sub': 'Prices in Peruvian soles (S/). Every service includes a complimentary drink.', 'services.cats': 'Service categories',
@@ -43,9 +43,10 @@
     'svc.facial': 'Facial cleansing', 'svc.facial.d': "Cleansing and a mask for men's skin.",
     'svc.tinte': 'Hair or beard color', 'svc.tinte.d': 'Color or grey coverage. Quoted by length.',
     'svc.diseno': 'Design / lines', 'svc.diseno.d': 'Freehand lines and designs to complete your cut.',
-    'price.ask': 'Ask us', 'combos.badge': 'Special offer',
+    'price.ask': 'Price on WhatsApp', 'combos.badge': 'Special offer',
+    'hero.note': '<strong>Haircut S/ 45</strong> · <strong>Cut + beard + face mask S/ 80</strong> · Pay with Yape, Plin, card or cash',
     'perk': '<strong>Complimentary drink</strong> included with every service.',
-    'services.note': "Services marked “Ask us” are quoted on WhatsApp based on your hair and beard. Tap any service to book it.",
+    'services.note': "Tap any service to book it. Those marked “Price on WhatsApp” depend on your hair and beard: we quote them when we confirm your booking, before you come in.",
     'img.tools': 'Combs, clippers and razor on the workstation',
     'img.scissors': 'Barber scissors and clips on a towel',
     'img.team': "The Macho's Barber Shop team at the Miraflores shop",
@@ -92,28 +93,36 @@
       metaDesc: 'Barbería en Miraflores, Lima: cortes de cabello, fades, arreglo de barba y afeitado clásico con toalla caliente en Calle Berlín 413, a pasos del Parque Kennedy. Reserva por WhatsApp. Lun a sáb 10:00–20:30.',
       langLabel: 'Switch to English',
       step1: 'Elige tu servicio', step2: 'Barbero, día y hora', step3: 'Confirma tu cita',
-      any: 'Sin preferencia', fav: 'Tengo un favorito', other: 'Otro', ask: 'Consultar',
+      any: 'Sin preferencia', fav: 'Tengo un favorito', other: 'Otro', ask: 'Precio en el chat',
+      sExtras: 'Extras', toConfirm: 'por confirmar', extrasTitle: '¿Le sumas algo? Un toque y va en tu reserva',
+      upgradeT: 'Hazlo combo: corte + barba + mascarilla', upgradeD: 'El paquete de la casa, por S/ 35 más', upgradeOn: 'Agregado', upgradeOff: '+S/ 35',
       today: 'Hoy', tomorrow: 'Mañana', closedDay: 'Cerrado', noSlots: 'No quedan horarios para este día. Elige otro día.',
       sService: 'Servicio', sBarber: 'Barbero', sDate: 'Día', sTime: 'Hora', sPrice: 'Precio', from: 'desde',
       openNow: 'Abierto ahora · cierra 20:30', opensToday: 'Cerrado · abre hoy a las 10:00',
       opensTomorrow: 'Cerrado · abre mañana a las 10:00', opensMonday: 'Cerrado · abre el lunes a las 10:00',
-      waGeneric: "Hola Macho's Barber, quiero información para agendar una cita.",
-      msg: (s) => `Hola Macho's Barber, quiero agendar ${s.article} ${s.service} para el día ${s.date} a las ${s.time}.` +
-        `\nBarbero: ${s.barber}` + (s.name ? `\nNombre: ${s.name}` : '') + '\n(Enviado desde la web)'
+      waGeneric: "Hola Macho's Barber, quiero reservar una cita.\n• Servicio: corte / barba / corte + barba + mascarilla\n• Día y hora: \n• Barbero (si tienes preferencia): ",
+      msg: (s) => "Hola Macho's Barber, quiero reservar una cita:" +
+        `\n• Servicio: ${s.service}` + (s.extras ? `\n• Extras: ${s.extras}` : '') +
+        `\n• Día: ${s.date} · ${s.time}` + `\n• Barbero: ${s.barber}` + (s.name ? `\n• Nombre: ${s.name}` : '') +
+        '\n¿Me confirman la cita?'
     },
     en: {
       metaTitle: "Macho's Barber Shop | Barber in Miraflores near Kennedy Park, Lima",
       metaDesc: "Barber shop in Miraflores, Lima: haircuts, fades, beard trims and classic hot-towel shaves at Calle Berlín 413, steps from Kennedy Park. Book on WhatsApp. Mon–Sat 10 am–8:30 pm.",
       langLabel: 'Cambiar a español',
       step1: 'Choose your service', step2: 'Barber, day & time', step3: 'Confirm your booking',
-      any: 'No preference', fav: 'I have a favorite', other: 'Other', ask: 'Ask us',
+      any: 'No preference', fav: 'I have a favorite', other: 'Other', ask: 'Price on WhatsApp',
+      sExtras: 'Extras', toConfirm: 'to be confirmed', extrasTitle: 'Add something? One tap and it goes in your booking',
+      upgradeT: 'Make it a combo: cut + beard + face mask', upgradeD: 'The house package, for S/ 35 more', upgradeOn: 'Added', upgradeOff: '+S/ 35',
       today: 'Today', tomorrow: 'Tomorrow', closedDay: 'Closed', noSlots: 'No times left for this day. Please pick another day.',
       sService: 'Service', sBarber: 'Barber', sDate: 'Day', sTime: 'Time', sPrice: 'Price', from: 'from',
       openNow: 'Open now · closes 8:30 pm', opensToday: 'Closed · opens today at 10:00 am',
       opensTomorrow: 'Closed · opens tomorrow at 10:00 am', opensMonday: 'Closed · opens Monday at 10:00 am',
-      waGeneric: "Hi Macho's Barber, I'd like some information to book an appointment.",
-      msg: (s) => `Hi Macho's Barber, I'd like to book: ${s.service} on ${s.date} at ${s.time}.` +
-        `\nBarber: ${s.barber}` + (s.name ? `\nName: ${s.name}` : '') + '\n(Sent from the website)'
+      waGeneric: "Hi Macho's Barber, I'd like to book an appointment.\n• Service: haircut / beard / cut + beard + face mask\n• Day and time: \n• Barber (if you have a preference): ",
+      msg: (s) => "Hi Macho's Barber, I'd like to book:" +
+        `\n• Service: ${s.service}` + (s.extras ? `\n• Extras: ${s.extras}` : '') +
+        `\n• Day: ${s.date} · ${s.time}` + `\n• Barber: ${s.barber}` + (s.name ? `\n• Name: ${s.name}` : '') +
+        '\nCould you confirm it?'
     }
   };
   const FEMININE = new Set(['facial']); // "una" en el mensaje en español
@@ -300,6 +309,53 @@
       }));
     },
     find(id) { for (const g of this.services()) for (const s of g.items) if (s.id === id) return s; return null; },
+    /* Venta cruzada: qué ofrecer según el servicio (ids de data-service en el HTML) */
+    EXTRAS: { corte: ['diseno', 'barba', 'facial'], infantil: ['diseno'], combo: ['diseno', 'facial', 'tinte'], ritual: ['corte', 'facial'], barba: ['corte', 'facial'], facial: ['corte', 'barba'], tinte: ['corte', 'barba'], diseno: ['corte'] },
+    extrasList() { return this.state.extras.map((id) => this.find(id)).filter(Boolean); },
+    priceTotal() {
+      const items = [this.find(this.state.service), ...this.extrasList()];
+      const known = items.filter((x) => x.price != null).reduce((a, x) => a + x.price, 0);
+      const unknown = items.some((x) => x.price == null);
+      if (!known) return t('ask');
+      return 'S/ ' + known + (unknown ? ' + ' + t('toConfirm') : '');
+    },
+    renderExtras() {
+      const box = $('#bkExtras'); if (!box) return;
+      const s = this.state; box.innerHTML = '';
+      const ids = (this.EXTRAS[s.service] || []).filter((id) => this.find(id));
+      s.extras = s.extras.filter((id) => ids.includes(id));
+      if (s.service === 'corte' || s.service === 'combo') {
+        const up = document.createElement('button');
+        up.type = 'button'; up.className = 'bk-upgrade';
+        up.setAttribute('aria-pressed', String(s.service === 'combo' && s.upgraded === true));
+        up.innerHTML = '<span><strong></strong><small></small></span><b></b>';
+        $('strong', up).textContent = t('upgradeT'); $('small', up).textContent = t('upgradeD');
+        $('b', up).textContent = s.service === 'combo' && s.upgraded ? t('upgradeOn') : t('upgradeOff');
+        if (s.service === 'combo' && !s.upgraded) up.hidden = true;
+        up.addEventListener('click', () => {
+          if (s.service === 'corte') { s.service = 'combo'; s.upgraded = true; }
+          else { s.service = 'corte'; s.upgraded = false; }
+          s.extras = []; this.render();
+        });
+        box.appendChild(up);
+      }
+      if (ids.length) {
+        const lab = document.createElement('span'); lab.className = 'bk-label'; lab.textContent = t('extrasTitle');
+        const pills = document.createElement('div'); pills.className = 'pills';
+        ids.forEach((id) => {
+          const it = this.find(id);
+          const b = this.pill('', s.extras.includes(id), () => {
+            s.extras = s.extras.includes(id) ? s.extras.filter((x) => x !== id) : [...s.extras, id];
+            this.render();
+          });
+          b.textContent = '+ ' + it.name;
+          const sm = document.createElement('small'); sm.textContent = this.priceLabel(it); b.appendChild(sm);
+          pills.appendChild(b);
+        });
+        box.append(lab, pills);
+      }
+      box.hidden = !box.children.length;
+    },
     priceLabel(s) { return s.price == null ? t('ask') : (s.from ? t('from') + ' ' : '') + 'S/ ' + s.price; },
 
     days() {
@@ -333,7 +389,7 @@
     },
 
     open(serviceId) {
-      this.state = { service: null, barber: 'any', barberName: '', day: null, time: null };
+      this.state = { service: null, barber: 'any', barberName: '', day: null, time: null, extras: [] };
       $('#bkName').value = ''; $('#bkBarberName').value = '';
       if (serviceId && this.find(serviceId)) { this.state.service = serviceId; this.step = 2; } else this.step = 1;
       this.render();
@@ -417,9 +473,11 @@
       // Paso 3: resumen
       if (this.step === 3) {
         const svc = this.find(s.service);
+        const ex = this.extrasList();
         const rows = [
-          [t('sService'), svc.name], [t('sBarber'), this.barberLabel()],
-          [t('sDate'), this.fmtDate(s.day)], [t('sTime'), this.fmtTime(s.time)], [t('sPrice'), this.priceLabel(svc)]
+          [t('sService'), svc.name], ...(ex.length ? [[t('sExtras'), ex.map((x) => x.name).join(', ')]] : []),
+          [t('sBarber'), this.barberLabel()],
+          [t('sDate'), this.fmtDate(s.day)], [t('sTime'), this.fmtTime(s.time)], [t('sPrice'), this.priceTotal()]
         ];
         const dl = $('#bkSummary'); dl.innerHTML = '';
         rows.forEach(([k, v]) => {
@@ -428,6 +486,7 @@
           const dd = document.createElement('dd'); dd.textContent = v;
           div.append(dt, dd); dl.appendChild(div);
         });
+        this.renderExtras();
       }
 
       // Pie
@@ -453,9 +512,10 @@
     },
     confirm() {
       const s = this.state; const svc = this.find(s.service);
+      const label = (x) => x.name + (x.price != null ? ' (S/ ' + x.price + ')' : ' (' + t('toConfirm') + ')');
       const text = T[lang].msg({
-        article: FEMININE.has(svc.id) ? 'una' : 'un',
-        service: svc.name, date: this.fmtDate(s.day), time: this.fmtTime(s.time),
+        service: label(svc), extras: this.extrasList().map(label).join(', '),
+        date: this.fmtDate(s.day), time: this.fmtTime(s.time),
         barber: this.barberLabel(), name: $('#bkName').value.trim()
       });
       window.open(waUrl(text), '_blank', 'noopener');

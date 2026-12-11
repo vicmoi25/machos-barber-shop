@@ -164,6 +164,8 @@ html[lang^="es"] .lang [data-lang="es"], html[lang^="en"] .lang [data-lang="en"]
 .hero__lead { max-width: 46ch; font-size: clamp(1.02rem, 2.6vw, 1.2rem); color: #ddd5c8; margin-bottom: 1.8rem; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.8rem; }
 .hero__ctas .btn { flex: 1 1 260px; }
+.hero__note { margin: -.6rem 0 1.4rem; color: var(--bone, #f3ecdf); font-size: .95rem; line-height: 1.5; }
+.hero__note strong { color: var(--gold-2); font-weight: 700; white-space: nowrap; }
 .hero__facts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .chip {
   display: inline-flex; align-items: center; gap: .45rem;
@@ -433,6 +435,17 @@ dialog { color: inherit; }
 .bk-svc small { color: var(--muted); font-size: .8rem; }
 .bk-svc b { color: var(--gold); white-space: nowrap; }
 .bk-field { border: 0; padding: 0; margin: 0 0 1.4rem; display: block; }
+/* Paso 3: subir a combo y sumar extras con un toque */
+.bk-extras { margin: 0 0 1.4rem; }
+.bk-extras[hidden] { display: none; }
+.bk-upgrade { display: flex; align-items: center; justify-content: space-between; gap: .8rem; width: 100%; padding: .9rem 1rem; margin-bottom: .9rem; border-radius: 14px; border: 1.5px dashed rgba(197, 157, 95, .6); background: #241f18; color: var(--bone, #f3ecdf); text-align: left; cursor: pointer; }
+.bk-upgrade strong { display: block; font-weight: 700; }
+.bk-upgrade small { display: block; color: var(--muted); font-size: .84rem; margin-top: .15rem; }
+.bk-upgrade b { flex: none; padding: .45rem .8rem; border-radius: 999px; background: var(--gold); color: #15120e; font-size: .88rem; }
+.bk-upgrade[aria-pressed="true"] { border-style: solid; border-color: var(--gold); }
+.bk-upgrade[aria-pressed="true"] b { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+.bk-extras .pill small { display: block; font-size: .76rem; opacity: .8; font-weight: 500; }
+.bk-extras .pill { text-align: left; min-height: 48px; }
 .bk-field legend, .bk-label { display: block; font: 600 .72rem/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-bottom: .7rem; padding: 0; }
 .pills { display: flex; flex-wrap: wrap; gap: .5rem; }
 .pills--scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -1.2rem; padding: 0 1.2rem .3rem; }
