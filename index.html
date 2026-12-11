@@ -46,17 +46,32 @@
     "@context": "https://schema.org",
     "@type": "HairSalon",
     "@id": "https://vicmoi25.github.io/machos-barber-shop/#barberia",
-    "url": "https://vicmoi25.github.io/machos-barber-shop/",
     "name": "Macho's Barber Shop",
-    "alternateName": "Macho's Barber Shop Miraflores",
-    "description": "Barbería en Miraflores, Lima. Cortes de cabello, fades, arreglo de barba y afeitado clásico con toalla caliente cerca al Parque Kennedy.",
-    "image": ["https://vicmoi25.github.io/machos-barber-shop/assets/img/equipo.webp", "https://vicmoi25.github.io/machos-barber-shop/assets/img/local-sillas.webp", "https://vicmoi25.github.io/machos-barber-shop/assets/img/og-image.jpg"],
+    "description": "Barbería en Miraflores, Lima. Cortes de cabello, fades, arreglo de barba y afeitado clásico cerca al Parque Kennedy.",
+    "url": "https://vicmoi25.github.io/machos-barber-shop/",
+    "image": [
+      "https://vicmoi25.github.io/machos-barber-shop/assets/img/equipo.webp",
+      "https://vicmoi25.github.io/machos-barber-shop/assets/img/local-sillas.webp",
+      "https://vicmoi25.github.io/machos-barber-shop/assets/img/og-image.jpg"
+    ],
     "logo": "https://vicmoi25.github.io/machos-barber-shop/assets/img/logo-light.png",
-    "telephone": "+51978292148",
+    "telephone": "+51 978 292 148",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+51 978 292 148",
+        "contactType": "reservas por WhatsApp"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+51 1 597 1572",
+        "contactType": "teléfono fijo"
+      }
+    ],
     "email": "machosbarbershop0@gmail.com",
-    "priceRange": "$$",
+    "priceRange": "S/ 45 - S/ 80",
     "currenciesAccepted": "PEN",
-    "paymentAccepted": "Efectivo, Yape, Plin, Tarjeta de débito, Tarjeta de crédito, Pago sin contacto (NFC)",
+    "paymentAccepted": "Efectivo, Yape, Plin, Visa / Mastercard, Pago sin contacto (NFC)",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Calle Berlín 413",
@@ -65,32 +80,109 @@
       "postalCode": "15074",
       "addressCountry": "PE"
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": -12.1203496, "longitude": -77.0338985 },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -12.1203496,
+      "longitude": -77.0338985
+    },
     "hasMap": "https://maps.google.com/?cid=4116686817329187937",
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "10:00",
-      "closes": "20:30"
-    }],
-    "areaServed": ["Miraflores", "San Isidro", "Barranco", "Surquillo", "Lima"],
-    "knowsLanguage": ["es", "en"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "10:00",
+        "closes": "20:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "43",
+      "bestRating": "5"
+    },
     "sameAs": [
       "https://www.instagram.com/machosbarbershop1/",
       "https://www.facebook.com/machosbarbershop1/"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Servicios de barbería",
+      "name": "Servicios y precios",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte de cabello" }, "price": "45", "priceCurrency": "PEN" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte + barba + mascarilla" }, "price": "80", "priceCurrency": "PEN" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ritual de barba premium con toallas calientes y Black Mask" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Arreglo de barba" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte infantil" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Limpieza facial" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tinte de cabello o barba" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño / líneas" } }
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corte de cabello",
+            "description": "Clásico, fade / degradado o a tijera, con acabado y peinado. Incluye bebida de cortesía."
+          },
+          "price": "45",
+          "priceCurrency": "PEN"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corte infantil",
+            "description": "Para los más pequeños, con diseños y líneas a pedido."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Ritual de Barba Premium",
+            "description": "Toallas calientes, masaje facial y aplicación de Black Mask."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Arreglo de barba",
+            "description": "Forma y perfilado para una barba limpia y definida."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corte + Barba + Mascarilla",
+            "description": "Corte a elección, arreglo de barba y mascarilla facial. Incluye bebida de cortesía."
+          },
+          "price": "80",
+          "priceCurrency": "PEN"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Limpieza facial",
+            "description": "Limpieza y mascarilla para piel masculina."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tinte de cabello o barba",
+            "description": "Color o cobertura de canas. Se cotiza según el largo."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diseño / líneas",
+            "description": "Líneas y diseños a mano alzada como complemento de tu corte."
+          }
+        }
       ]
     }
   }
