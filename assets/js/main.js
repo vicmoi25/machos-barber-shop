@@ -30,11 +30,9 @@
     'nav.services': 'Services', 'nav.about': 'About', 'nav.gallery': 'Lookbook', 'nav.reviews': 'Reviews', 'nav.location': 'Location', 'nav.open': 'Open menu',
     'cta.book': 'Book now', 'cta.bookNow': 'Book now', 'cta.whatsapp': 'Message us on WhatsApp',
     'hero.alt': "Barber doing a fade with clippers at Macho's Barber Shop",
-    'hero.eyebrow': 'Barber shop in Miraflores · Calle Berlín 413',
     'hero.title': 'Your style in the heart of <em>Miraflores</em>',
     'hero.lead': 'Haircuts, fades and hot-towel beard rituals, just a short walk from Kennedy Park. Every service includes a complimentary drink.',
-    'hero.rating': '· 43 Google reviews', 'hero.hours': 'Mon–Sat · 10:00 am – 8:30 pm', 'hero.scroll': 'See services',
-    'services.eyebrow': 'Our menu', 'services.title': 'Services & prices',
+    'hero.address': 'Calle Berlín 413, Miraflores', 'hero.rating': '· 43 Google reviews', 'hero.hours': 'Mon–Sat · 10:00 am – 8:30 pm', 'hero.scroll': 'See services', 'services.title': 'Services & prices',
     'services.sub': 'Prices in Peruvian soles (S/). Every service includes a complimentary drink.', 'services.cats': 'Service categories',
     'cat.cuts': 'Haircuts', 'cat.beard': 'Beard', 'cat.combos': 'Combos', 'cat.extras': 'Extras',
     'svc.corte': 'Haircut', 'svc.corte.d': 'Classic, fade or scissor cut, finished and styled. Includes a complimentary drink.',
@@ -51,15 +49,14 @@
     'img.tools': 'Combs, clippers and razor on the workstation',
     'img.scissors': 'Barber scissors and clips on a towel',
     'img.team': "The Macho's Barber Shop team at the Miraflores shop",
-    'about.badge': 'on Google Maps', 'about.eyebrow': "The Macho's experience", 'about.title': 'Classic barbering, modern technique',
+    'about.badge': 'on Google Maps', 'about.title': 'Classic barbering, modern technique',
     'about.p1': "At Macho's Barber Shop a team of professional barbers is ready to give you a great cut or shave right in Miraflores. The straight razor, hot towel and scissors of the traditional barber shop, with the fades and finishes people want today.",
     'about.team': '<strong>The team:</strong> 4 expert barbers plus the founder of the house, including <em>Mufasa</em>, <em>Jefferson</em> and <em>George</em>.',
     'about.p2': "Classic barber chairs, good music and a complimentary drink with every service. We're on Calle Berlín, a few blocks from Kennedy Park — perfect if you live, work or are staying in Miraflores.",
     'feat.1.t': 'Professional barbers', 'feat.1.d': 'Precision fades, scissor work and line-ups.',
     'feat.2.t': 'Premium beard ritual', 'feat.2.d': 'Hot towels, facial massage and a Black Mask.',
     'feat.3.t': 'Great vibe & music', 'feat.3.d': 'One of the things our clients mention most.',
-    'feat.4.t': 'Complimentary drink', 'feat.4.d': 'Included with every service.',
-    'look.eyebrow': 'Lookbook', 'look.title': 'Pick your style before you sit down',
+    'feat.4.t': 'Complimentary drink', 'feat.4.d': 'Included with every service.', 'look.title': 'Pick your style before you sit down',
     'look.sub': 'Real cuts done at our shop. Save the one you like and show it to your barber.',
     'look.prev': 'Previous', 'look.next': 'Next', 'look.aria': 'Haircut gallery',
     'look.1': 'Textured mid fade', 'look.1.alt': 'Side view of a mid fade with a textured top',
@@ -68,24 +65,21 @@
     'look.4': "Kids' cut with design", 'look.4.alt': 'Boy with a fade and a design line next to his barber',
     'look.5': 'Our shop', 'look.5.alt': 'Classic chrome barber chairs at the shop',
     'look.6': 'Your chair is waiting', 'look.6.alt': "Barber chairs with the Macho's cape in front of the mirrors",
-    'look.want': 'I want this', 'look.visit': 'Visit us', 'look.more': 'See more cuts on Instagram', 'look.follow': 'Follow',
-    'band.title': 'Book in 3 clicks', 'band.s1': 'Choose your service', 'band.s2': 'Barber, day & time', 'band.s3': 'Confirm on WhatsApp',
-    'reviews.eyebrow': 'Google reviews', 'reviews.title': 'What our clients say', 'reviews.aria': '4.6 out of 5 stars',
+    'look.want': 'Book this cut', 'look.visit': 'Visit us', 'look.more': 'See more cuts on Instagram', 'look.follow': 'Follow',
+    'band.title': 'Book in 3 clicks', 'band.s1': 'Choose your service', 'band.s2': 'Barber, day & time', 'band.s3': 'Confirm on WhatsApp', 'reviews.title': 'What our clients say', 'reviews.aria': '4.6 out of 5 stars',
     'reviews.count': '43 reviews on Google Maps', 'reviews.read': 'Read reviews on Google', 'reviews.write': 'Leave a review',
     'reviews.themes': 'Most mentioned in reviews',
     'theme.1.t': 'Friendly, professional service', 'theme.1.d': "Clients highlight the warm attention and the barbers' professionalism on every cut.",
     'theme.2.t': 'Great atmosphere & music', 'theme.2.d': "The shop's vibe is one of the most talked-about things: a visit you enjoy, not just an errand.",
     'theme.3.t': 'Top-notch facilities', 'theme.3.d': 'Classic barber chairs and a comfortable, well-equipped space right on Calle Berlín.',
-    'theme.4.t': 'The complimentary drink', 'theme.4.d': "Drinks during the service are one of our visitors' favorite touches.",
-    'loc.eyebrow': 'Visit us', 'loc.title': 'Location & hours',
+    'theme.4.t': 'The complimentary drink', 'theme.4.d': "Drinks during the service are one of our visitors' favorite touches.", 'loc.title': 'Location & hours',
     'loc.sub': 'On Calle Berlín, a short walk from Kennedy Park and steps from Av. José Pardo.',
     'loc.address': 'Address', 'loc.lm1': '≈ 7-minute walk from Kennedy Park', 'loc.lm2': 'Steps from Av. José Pardo',
     'loc.directions': 'Get directions', 'loc.hours': 'Opening hours', 'loc.closed': 'Closed',
     'loc.holidays': 'Hours may vary on public holidays.', 'loc.pay': 'Payment methods', 'loc.contact': 'Contact',
     'day.0': 'Sunday', 'day.1': 'Monday', 'day.2': 'Tuesday', 'day.3': 'Wednesday', 'day.4': 'Thursday', 'day.5': 'Friday', 'day.6': 'Saturday',
     'pay.cards': 'Visa / Mastercard', 'pay.nfc': 'Contactless (NFC)', 'pay.cash': 'Cash',
-    'footer.tag': 'Barber shop in Miraflores, Lima. Haircuts, fades, beard trims and classic shaves near Kennedy Park.',
-    'bk.kicker': 'Book your appointment', 'bk.close': 'Close', 'bk.barber': 'Barber', 'bk.barberName': "Your barber's name",
+    'footer.tag': 'Barber shop in Miraflores, Lima. Haircuts, fades, beard trims and classic shaves near Kennedy Park.', 'bk.close': 'Close', 'bk.barber': 'Barber', 'bk.barberName': "Your barber's name",
     'bk.day': 'Day', 'bk.time': 'Time', 'bk.name': 'Your name (optional)',
     'bk.note': 'WhatsApp will open with your message ready. The shop will confirm availability.',
     'bk.back': 'Back', 'bk.next': 'Continue', 'bk.confirm': 'Confirm on WhatsApp'
@@ -276,7 +270,7 @@
       if (e.key === 'ArrowLeft') track.scrollBy({ left: -step(), behavior: 'smooth' });
     });
 
-    const lb = $('#lightbox'); const lbImg = $('#lightboxImg');
+    const lb = $('#lightbox'); const lbImg = document.createElement('img'); lbImg.id = 'lightboxImg'; lb.appendChild(lbImg);
     $$('[data-lightbox]').forEach((btn) => btn.addEventListener('click', () => {
       lbImg.src = btn.dataset.lightbox;
       lbImg.alt = $('img', btn).alt;
@@ -505,7 +499,8 @@
         $('img', art).src = a.photoUri || 'assets/img/favicon-48.png';
         $('strong', art).textContent = a.displayName || 'Google';
         $('small', art).textContent = r.relativePublishTimeDescription || '';
-        $('.review__stars', art).textContent = '★'.repeat(Math.round(r.rating || 0));
+        const st = $('.review__stars', art); st.setAttribute('role', 'img'); st.setAttribute('aria-label', (r.rating || 0) + ' / 5');
+        st.innerHTML = '<svg><use href="#i-star"/></svg>'.repeat(Math.round(r.rating || 0));
         $('p', art).textContent = (r.text && r.text.text) || '';
         const link = $('a', art); if (a.uri) link.href = a.uri; else link.remove();
         box.appendChild(art);
@@ -513,18 +508,6 @@
       if (box.children.length) box.hidden = false;
       if (data.rating) $$('.score__num').forEach((el) => { el.textContent = data.rating.toFixed(1); });
     } catch (e) { /* sin conexión o key inválida: se mantiene el resumen estático */ }
-  }
-
-  /* ---------------------------------------------------------
-     ANIMACIÓN AL HACER SCROLL
-     --------------------------------------------------------- */
-  function initReveal() {
-    if (reduceMotion || !('IntersectionObserver' in window)) return;
-    const els = $$('.section__head, .menu__cat, .about__photo, .about__text, .score, .theme, .map, .info__block, .band__inner');
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-    els.forEach((el) => { el.classList.add('reveal'); io.observe(el); });
   }
 
   /* ---------------------------------------------------------
@@ -536,7 +519,6 @@
   initHeroVideo();
   initCatTabs();
   initCarousel();
-  initReveal();
   initLiveReviews();
   setInterval(updateStatus, 60 * 1000);
   const y = $('#year'); if (y) y.textContent = new Date().getFullYear();

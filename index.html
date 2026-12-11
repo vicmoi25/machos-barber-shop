@@ -158,7 +158,6 @@
       </div>
       <div class="hero__shade"></div>
       <div class="container hero__content">
-        <p class="eyebrow"><span class="stars-deco" aria-hidden="true">★</span> <span data-i18n="hero.eyebrow">Barbería en Miraflores · Calle Berlín 413</span> <span class="stars-deco" aria-hidden="true">★</span></p>
         <h1 id="hero-title" data-i18n-html="hero.title">Tu estilo en el corazón de <em>Miraflores</em></h1>
         <p class="hero__lead" data-i18n="hero.lead">Cortes, fades y ritual de barba con toallas calientes, a pocos minutos a pie del Parque Kennedy. Todos los servicios incluyen una bebida de cortesía.</p>
         <div class="hero__ctas">
@@ -170,6 +169,7 @@
           </a>
         </div>
         <ul class="hero__facts">
+          <li><a href="#ubicacion" class="chip"><svg class="ic"><use href="#i-pin"/></svg><span data-i18n="hero.address">Calle Berlín 413, Miraflores</span></a></li>
           <li>
             <a href="#resenas" class="chip">
               <span class="chip__stars" aria-hidden="true"><svg><use href="#i-star"/></svg></span>
@@ -187,7 +187,6 @@
     <section class="section services" id="servicios" aria-labelledby="services-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow"><span class="stars-deco" aria-hidden="true">★</span> <span data-i18n="services.eyebrow">Carta de servicios</span> <span class="stars-deco" aria-hidden="true">★</span></p>
           <h2 id="services-title" data-i18n="services.title">Servicios y precios</h2>
           <p class="section__sub" data-i18n="services.sub">Precios en soles (S/). Todos los servicios incluyen una bebida de cortesía.</p>
         </header>
@@ -316,16 +315,15 @@
           </figcaption>
         </figure>
         <div class="about__text">
-          <p class="eyebrow eyebrow--left"><span data-i18n="about.eyebrow">La experiencia Macho's</span></p>
           <h2 id="about-title" data-i18n="about.title">Barbería clásica, técnica moderna</h2>
           <p data-i18n="about.p1">En Macho's Barber Shop un equipo de barberos profesionales te espera para darte la experiencia única de un buen corte o afeitado en Miraflores. Navaja, toalla caliente y tijera de la barbería de siempre, con los fades y acabados que se llevan hoy.</p>
           <p data-i18n="about.p2">Sillones clásicos, buena música y una bebida de cortesía en cada servicio. Estamos en la Calle Berlín, a unas cuadras del Parque Kennedy: ideal si vives, trabajas o te hospedas en Miraflores.</p>
           <p class="team-line" data-i18n-html="about.team"><strong>El equipo:</strong> 4 barberos expertos y el fundador de la casa, entre ellos <em>Mufasa</em>, <em>Jefferson</em> y <em>George</em>.</p>
           <ul class="features">
-            <li><svg class="ic ic--gold"><use href="#i-scissors"/></svg><div><strong data-i18n="feat.1.t">Barberos profesionales</strong><span data-i18n="feat.1.d">Precisión en fades, tijera y perfilados.</span></div></li>
-            <li><svg class="ic ic--gold"><use href="#i-razor"/></svg><div><strong data-i18n="feat.2.t">Ritual de barba premium</strong><span data-i18n="feat.2.d">Toallas calientes, masaje facial y Black Mask.</span></div></li>
-            <li><svg class="ic ic--gold"><use href="#i-music"/></svg><div><strong data-i18n="feat.3.t">Ambiente y música</strong><span data-i18n="feat.3.d">Uno de los puntos que más destacan los clientes.</span></div></li>
-            <li><svg class="ic ic--gold"><use href="#i-glass"/></svg><div><strong data-i18n="feat.4.t">Bebida de cortesía</strong><span data-i18n="feat.4.d">Incluida en todos nuestros servicios.</span></div></li>
+            <li><div><strong data-i18n="feat.1.t">Barberos profesionales</strong><span data-i18n="feat.1.d">Precisión en fades, tijera y perfilados.</span></div></li>
+            <li><div><strong data-i18n="feat.2.t">Ritual de barba premium</strong><span data-i18n="feat.2.d">Toallas calientes, masaje facial y Black Mask.</span></div></li>
+            <li><div><strong data-i18n="feat.3.t">Ambiente y música</strong><span data-i18n="feat.3.d">Uno de los puntos que más destacan los clientes.</span></div></li>
+            <li><div><strong data-i18n="feat.4.t">Bebida de cortesía</strong><span data-i18n="feat.4.d">Incluida en todos nuestros servicios.</span></div></li>
           </ul>
           <button class="btn btn--gold" type="button" data-book><span data-i18n="cta.book">Reservar cita</span><svg class="ic"><use href="#i-arrow"/></svg></button>
         </div>
@@ -337,7 +335,6 @@
       <div class="container">
         <header class="section__head section__head--row">
           <div>
-            <p class="eyebrow eyebrow--left"><span data-i18n="look.eyebrow">Lookbook</span></p>
             <h2 id="look-title" data-i18n="look.title">Elige tu estilo antes de sentarte</h2>
             <p class="section__sub" data-i18n="look.sub">Cortes reales hechos en nuestro local. Guarda el que te guste y muéstraselo a tu barbero.</p>
           </div>
@@ -353,28 +350,28 @@
           <button class="post__img" type="button" data-lightbox="assets/img/fade-bajo.webp" aria-label="Ampliar foto">
             <img src="assets/img/fade-bajo-800.webp" alt="Corte mid fade con textura arriba, vista lateral" width="800" height="876" loading="lazy" decoding="async" data-i18n-attr="alt:look.1.alt">
           </button>
-          <footer class="post__foot"><strong data-i18n="look.1">Mid fade texturizado</strong><button class="post__book" type="button" data-book-service="corte" data-i18n="look.want">Lo quiero</button></footer>
+          <footer class="post__foot"><strong data-i18n="look.1">Mid fade texturizado</strong><button class="post__book" type="button" data-book-service="corte" data-i18n="look.want">Reservar este corte</button></footer>
         </article>
         <article class="post">
           <header class="post__head"><img src="assets/img/favicon-48.png" alt="" width="32" height="32"><span><strong>machosbarbershop1</strong><small>Miraflores, Lima</small></span></header>
           <button class="post__img" type="button" data-lightbox="assets/img/pompadour-fade.webp" aria-label="Ampliar foto">
             <img src="assets/img/pompadour-fade-800.webp" alt="Pompadour con skin fade y barba perfilada" width="800" height="908" loading="lazy" decoding="async" data-i18n-attr="alt:look.2.alt">
           </button>
-          <footer class="post__foot"><strong data-i18n="look.2">Pompadour + skin fade + barba</strong><button class="post__book" type="button" data-book-service="combo" data-i18n="look.want">Lo quiero</button></footer>
+          <footer class="post__foot"><strong data-i18n="look.2">Pompadour + skin fade + barba</strong><button class="post__book" type="button" data-book-service="combo" data-i18n="look.want">Reservar este corte</button></footer>
         </article>
         <article class="post">
           <header class="post__head"><img src="assets/img/favicon-48.png" alt="" width="32" height="32"><span><strong>machosbarbershop1</strong><small>Miraflores, Lima</small></span></header>
           <button class="post__img" type="button" data-lightbox="assets/img/fade-alto.webp" aria-label="Ampliar foto">
             <img src="assets/img/fade-alto-800.webp" alt="High fade con el cabello peinado hacia atrás" width="800" height="813" loading="lazy" decoding="async" data-i18n-attr="alt:look.3.alt">
           </button>
-          <footer class="post__foot"><strong data-i18n="look.3">High fade · slick back</strong><button class="post__book" type="button" data-book-service="corte" data-i18n="look.want">Lo quiero</button></footer>
+          <footer class="post__foot"><strong data-i18n="look.3">High fade · slick back</strong><button class="post__book" type="button" data-book-service="corte" data-i18n="look.want">Reservar este corte</button></footer>
         </article>
         <article class="post">
           <header class="post__head"><img src="assets/img/favicon-48.png" alt="" width="32" height="32"><span><strong>machosbarbershop1</strong><small>Miraflores, Lima</small></span></header>
           <button class="post__img" type="button" data-lightbox="assets/img/corte-nino.webp" aria-label="Ampliar foto">
             <img src="assets/img/corte-nino-800.webp" alt="Niño con corte degradado y línea de diseño junto a su barbero" width="800" height="1001" loading="lazy" decoding="async" data-i18n-attr="alt:look.4.alt">
           </button>
-          <footer class="post__foot"><strong data-i18n="look.4">Corte infantil con diseño</strong><button class="post__book" type="button" data-book-service="infantil" data-i18n="look.want">Lo quiero</button></footer>
+          <footer class="post__foot"><strong data-i18n="look.4">Corte infantil con diseño</strong><button class="post__book" type="button" data-book-service="infantil" data-i18n="look.want">Reservar este corte</button></footer>
         </article>
         <article class="post">
           <header class="post__head"><img src="assets/img/favicon-48.png" alt="" width="32" height="32"><span><strong>machosbarbershop1</strong><small>Miraflores, Lima</small></span></header>
@@ -417,7 +414,6 @@
     <section class="section reviews" id="resenas" aria-labelledby="reviews-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow"><span class="stars-deco" aria-hidden="true">★</span> <span data-i18n="reviews.eyebrow">Reseñas de Google</span> <span class="stars-deco" aria-hidden="true">★</span></p>
           <h2 id="reviews-title" data-i18n="reviews.title">Lo que dicen nuestros clientes</h2>
         </header>
         <div class="reviews__grid">
@@ -442,14 +438,14 @@
             </div>
           </div>
           <div class="themes">
-            <p class="themes__label" data-i18n="reviews.themes">Lo más mencionado en las reseñas</p>
+            <h3 class="themes__title" data-i18n="reviews.themes">Lo más mencionado en las reseñas</h3>
             <!-- Las reseñas en vivo de Google se insertan aquí si se configura la API (ver assets/js/main.js → CONFIG.googlePlaces) -->
             <div class="live-reviews" id="liveReviews" hidden></div>
             <div class="themes__grid" id="reviewThemes">
-              <article class="theme"><svg class="ic ic--gold"><use href="#i-scissors"/></svg><h3 data-i18n="theme.1.t">Trato amable y profesional</h3><p data-i18n="theme.1.d">Los clientes destacan la atención cercana y el profesionalismo de los barberos en cada corte.</p></article>
-              <article class="theme"><svg class="ic ic--gold"><use href="#i-music"/></svg><h3 data-i18n="theme.2.t">Ambiente y buena música</h3><p data-i18n="theme.2.d">El ambiente del local es de lo más comentado: una visita que se disfruta, no solo un trámite.</p></article>
-              <article class="theme"><svg class="ic ic--gold"><use href="#i-star"/></svg><h3 data-i18n="theme.3.t">Instalaciones de primera</h3><p data-i18n="theme.3.d">Sillones clásicos y un espacio cómodo y bien equipado en plena Calle Berlín.</p></article>
-              <article class="theme"><svg class="ic ic--gold"><use href="#i-glass"/></svg><h3 data-i18n="theme.4.t">La bebida de cortesía</h3><p data-i18n="theme.4.d">Las bebidas durante el servicio son uno de los detalles favoritos de quienes nos visitan.</p></article>
+              <article class="theme"><h3 data-i18n="theme.1.t">Trato amable y profesional</h3><p data-i18n="theme.1.d">Los clientes destacan la atención cercana y el profesionalismo de los barberos en cada corte.</p></article>
+              <article class="theme"><h3 data-i18n="theme.2.t">Ambiente y buena música</h3><p data-i18n="theme.2.d">El ambiente del local es de lo más comentado: una visita que se disfruta, no solo un trámite.</p></article>
+              <article class="theme"><h3 data-i18n="theme.3.t">Instalaciones de primera</h3><p data-i18n="theme.3.d">Sillones clásicos y un espacio cómodo y bien equipado en plena Calle Berlín.</p></article>
+              <article class="theme"><h3 data-i18n="theme.4.t">La bebida de cortesía</h3><p data-i18n="theme.4.d">Las bebidas durante el servicio son uno de los detalles favoritos de quienes nos visitan.</p></article>
             </div>
           </div>
         </div>
@@ -460,7 +456,6 @@
     <section class="section location" id="ubicacion" aria-labelledby="loc-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow"><span class="stars-deco" aria-hidden="true">★</span> <span data-i18n="loc.eyebrow">Visítanos</span> <span class="stars-deco" aria-hidden="true">★</span></p>
           <h2 id="loc-title" data-i18n="loc.title">Ubicación y horarios</h2>
           <p class="section__sub" data-i18n="loc.sub">En la Calle Berlín, a pocos minutos a pie del Parque Kennedy y a pasos de la Av. José Pardo.</p>
         </header>
@@ -553,7 +548,6 @@
     <form method="dialog" class="booking__card" id="bookingForm" novalidate>
       <header class="booking__head">
         <div>
-          <p class="booking__kicker" data-i18n="bk.kicker">Reserva tu cita</p>
           <h2 id="booking-title" data-bk-title>Elige tu servicio</h2>
         </div>
         <button class="round-btn" type="button" data-close aria-label="Cerrar" data-i18n-attr="aria-label:bk.close"><svg><use href="#i-close"/></svg></button>
@@ -603,7 +597,6 @@
   <!-- ============ LIGHTBOX ============ -->
   <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
     <button class="round-btn lightbox__close" type="button" data-close aria-label="Cerrar" data-i18n-attr="aria-label:bk.close"><svg><use href="#i-close"/></svg></button>
-    <img alt="" id="lightboxImg">
   </dialog>
 
   <script src="assets/js/main.js" defer></script>
